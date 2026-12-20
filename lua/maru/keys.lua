@@ -23,7 +23,6 @@ vim.keymap.set("n", "H", "<C-w>h")
 vim.keymap.set("n", "L", "<C-w>l")
 
 vim.keymap.set("v", "ga", "<PLUG>(EasyAlign)")
-vim.keymap.set("x", "ga", "<PLUG>(EasyAlign)")
 
 -- see https://stackoverflow.com/a/4468491
 vim.keymap.set("n", "<leader>q", ":bp|bd #<CR>")
