@@ -19,7 +19,7 @@ Personal Neovim configuration (Neovim 0.13-dev; requires 0.11+ for the native `v
 
 1. `init.lua` → `require("maru")` → `lua/maru/init.lua` (all `vim.opt` settings, WSL clipboard detection) → `lua/maru/keys.lua` (leader = space, global non-plugin maps).
 2. `require("lazy").setup("plugins")` — lazy.nvim imports **every file** in `lua/plugins/`, each returning a spec table (or a list of them). Adding a plugin = adding a file there; no central registry to update. `lua/plugins/init.lua` is the catch-all for small plugins that need no config (colorschemes, mason, autopairs, commentary…).
-3. `after/plugin/*.lua` runs after all plugins are loaded: `lsp.lua` (LSP + LspAttach keymaps), `colors.lua` (colorscheme selection via the global `SetColorScheme()` function), `treesitter.lua` (fully commented out).
+3. `after/plugin/*.lua` runs after all plugins are loaded: `lsp.lua` (LSP + LspAttach keymaps), and `colors.lua` (colorscheme selection via the global `SetColorScheme()` function).
 4. `after/ftplugin/<ft>.lua` — per-filetype indent width only.
 
 ## Conventions
@@ -36,5 +36,4 @@ Personal Neovim configuration (Neovim 0.13-dev; requires 0.11+ for the native `v
 
 ## Gotchas
 
-- `lua/plugins/easymotion.lua` actually configures **leap.nvim**; the `<Plug>(easymotion-*)` maps still in `lua/maru/keys.lua:26-27` are dead — the plugin is gone.
-- `<leader>pi` in `keys.lua` sources a `lua/maru/packer.lua` that no longer exists.
+- `lua/plugins/easymotion.lua` actually configures **leap.nvim**.
