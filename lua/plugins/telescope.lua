@@ -2,7 +2,6 @@ return {
 	"nvim-telescope/telescope.nvim",
 	dependencies = {
 		"nvim-lua/plenary.nvim",
-		"nvim-telescope/telescope-ui-select.nvim",
 		"nvim-telescope/telescope-symbols.nvim",
 	},
 	keys = {
@@ -44,11 +43,6 @@ return {
 						["<C-d>"] = "delete_buffer",
 					},
 				},
-			},
-		},
-		extensions = {
-			["ui-select"] = {
-				-- require("telescope.themes").get_cursor({}),
 			},
 		},
 	},
