@@ -2,9 +2,6 @@ return {
 	{
 		"folke/neodev.nvim",
 		opts = {},
-		dependencies = {
-			{ "williamboman/mason-lspconfig.nvim", dependencies = { "mason-org/mason.nvim" } },
-		},
 	},
 	{
 		"stevearc/dressing.nvim",
