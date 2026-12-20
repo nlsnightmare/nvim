@@ -29,10 +29,4 @@ vim.keymap.set("x", "ga", "<PLUG>(EasyAlign)")
 vim.keymap.set("n", "<leader>q", ":bp|bd #<CR>")
 vim.keymap.set("n", "<leader>Q", ":%bd<CR>")
 
-vim.keymap.set("n", "<leader>pi", function()
-	local home = os.getenv("HOME") .. "/.config/nvim/lua/maru/packer.lua"
-	vim.cmd("source " .. home)
-	vim.cmd("PackerSync")
-end)
-
 vim.keymap.set("n", "<leader><leader>", ":so<cr>")
