@@ -105,7 +105,7 @@ return {
 				args = { "--inspect", "${file}" },
 				sourceMaps = true,
 				skipFiles = { "<node_internals>/**", "node_modules/**" },
-				outFiles = { "${workspaceRoot/**/*.js" },
+				outFiles = { "${workspaceRoot}/**/*.js" },
 			},
 			{
 				name = "Attach",
