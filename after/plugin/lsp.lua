@@ -57,7 +57,7 @@ vim.lsp.config("lua_ls", {
 vim.lsp.enable({
 	"clangd",
 	"gleam",
-	"runst_analyzer",
+	"rust_analyzer",
 	"dartls",
 	"lua_ls",
 	"intelephense",
