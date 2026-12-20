@@ -63,9 +63,7 @@ return {
 	opts_extend = { "sources.default" },
 
 	dependencies = {
-		"ray-x/lsp_signature.nvim",
 		"neovim/nvim-lspconfig",
-		"Issafalcon/lsp-overloads.nvim",
 		{
 			"L3MON4D3/LuaSnip",
 			version = "v2.*",
