@@ -42,8 +42,6 @@ return {
 		end,
 	},
 
-	-- Move around
-	{ "echasnovski/mini.nvim", version = false },
 	{
 		"windwp/nvim-autopairs",
 		event = "InsertEnter",
