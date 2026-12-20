@@ -39,6 +39,7 @@ vim.opt.splitright = true
 
 vim.opt.swapfile = false
 
+vim.opt.undofile = true
 vim.opt.hlsearch = false
 vim.opt.incsearch = true
 
