@@ -6,7 +6,7 @@ snippet if
   }
 
 snippet for
-  @for ($1 of places().data; track $1.id}) {
+  @for (${1:item} of ${2:items}; track $1.id) {
     $0
   }
 
