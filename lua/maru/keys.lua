@@ -22,10 +22,6 @@ vim.keymap.set("n", "<leader>|", ":vs<cr>")
 vim.keymap.set("n", "H", "<C-w>h")
 vim.keymap.set("n", "L", "<C-w>l")
 
-vim.g.EasyMotion_smartcase = 1
-vim.keymap.set("n", "<leader>s", "<Plug>(easymotion-bd-f)")
-vim.keymap.set("n", "<leader>S", "<Plug>(easymotion-sn)")
-
 vim.keymap.set("v", "ga", "<PLUG>(EasyAlign)")
 vim.keymap.set("x", "ga", "<PLUG>(EasyAlign)")
 
