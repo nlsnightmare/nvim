@@ -46,7 +46,7 @@ return {
 		{ "<leader>dn", function() require('dap').continue() end,           desc = "Step Continue"                },
 		{ "<leader>dk", function() require('dap.ui.widgets').hover() end,   desc = "Hover"                        },
 		{ "<leader>dp", function() require('dap.ui.widgets').preview() end, desc = "Preview"                      },
-		{ "<leader>de", function() require('dapui').eval() end,             desc = "Evaluate", mode = "v"         },
+		{ "<leader>de", function() require("dap.ui.widgets").hover() end,             desc = "Evaluate", mode = "v"         },
 	},
 	config = function()
 		local dap = require("dap")
