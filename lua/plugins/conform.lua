@@ -2,7 +2,7 @@ return {
 	"stevearc/conform.nvim",
 	lazy = false,
 	event = { "BufWritePre" },
-	cmd = { "Conform" },
+	cmd = { "ConformInfo" },
 	keys = {
 		{
 			-- Customize or remove this keymap to your liking
