@@ -1,7 +1,7 @@
 return {
 	"nguyenvukhang/nvim-toggler",
 	lazy = false,
-	config = {
+	opts = {
 		inverses = {
 			["accept"] = "reject",
 			["public"] = "private",

@@ -3,7 +3,7 @@ return {
 	keys = {
 		{ "-", ":Oil --float<CR>", desc = "Open Parent Directory" },
 	},
-	config = {
+	opts = {
 		keymaps = {
 			["g?"] = "actions.show_help",
 			["<CR>"] = "actions.select",
