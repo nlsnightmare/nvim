@@ -27,7 +27,7 @@ return {
 			html = { "prettierd", "prettier", stop_after_first = true },
 			htmlangular = { "prettierd", "prettier", stop_after_first = true },
 			xml = { "prettierd", "xmlformatter" },
-			sql = { "pgformat" },
+			sql = { "pg_format" },
 			cs = { "csharpier" },
 			javascript = { "prettierd", "prettier", stop_after_first = true },
 			blade = { "blade-formatter" },
