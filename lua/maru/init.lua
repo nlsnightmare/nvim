@@ -14,10 +14,6 @@ local tab_size = 4
 vim.opt.guicursor = ""
 vim.opt.ignorecase = true
 
--- no idea why this doesn't work
--- vim.opt.autoindent = true
-vim.cmd([[set autoindent]])
-
 vim.opt.number = true
 vim.opt.relativenumber = true
 
