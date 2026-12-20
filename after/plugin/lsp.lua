@@ -89,8 +89,8 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 		-- stylua: ignore start
 		vim.keymap.set("n", "gD", ":vsp<cr><C-]>", opts)
-		vim.keymap.set("n", "gr", telescope.lsp_references)
-		vim.keymap.set("n", "gd", telescope.lsp_definitions)
+		vim.keymap.set("n", "gr", telescope.lsp_references, opts)
+		vim.keymap.set("n", "gd", telescope.lsp_definitions, opts)
 		vim.keymap.set("n", "<leader>vws", vim.lsp.buf.workspace_symbol, opts)
 		vim.keymap.set("n", "<leader>vd", vim.diagnostic.open_float, opts)
 		vim.keymap.set("n", "<leader>a", vim.lsp.buf.code_action, opts)

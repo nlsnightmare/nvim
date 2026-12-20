@@ -10,7 +10,6 @@ return {
 		{ "<C-h>", ":Telescope keymaps<CR>" },
 		{ "<C-e>", ":Telescope find_files<CR>" },
 		{ "<C-b>", ":Telescope buffers<CR>" },
-		{ "gr", ":Telescope lsp_references<cr>", desc = "LSP references" },
 		{ "<F12>", ":Telescope lsp_implementations<cr>", desc = "LSP Implementations" },
 		{ "<C-p>", ":Telescope commands<cr>", desc = "Commands " },
 		{ "[?", ":Telescope diagnostics<cr>", desc = "Diagnostics" },
