@@ -46,7 +46,6 @@ return {
 			ghost_text = {
 				enabled = false,
 			},
-			signature = {},
 			documentation = {
 				window = { border = "single" },
 				auto_show = true,
