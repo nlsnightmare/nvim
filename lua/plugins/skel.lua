@@ -13,12 +13,14 @@ return {
 					return require("maru.snippets").namespace(file)
 				end
 
-				if string.match(file, "/app/.*.php$") then
-					local folder = vim.split(file, "/app/")
-					local ns = string.gsub(folder[2], "/[^/]*.php", "")
+				if file:match("/app/.*%.php$") then
+					local relative = vim.split(file, "/app/", { plain = true })[2]
+					local folder = vim.fs.dirname(relative)
+					if folder == "." then
+						return "App"
+					end
 
-					ns = string.gsub(ns, "/[a-zA-Z]*.php", "")
-					ns = string.gsub(ns, "/", "\\")
+					local ns = folder:gsub("/", "\\")
 					return "App\\" .. ns
 				end
 
