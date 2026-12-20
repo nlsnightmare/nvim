@@ -4,11 +4,6 @@ vim.opt.autoindent = true
 vim.opt.completeopt = { "menu", "menuone", "noselect", "noinsert", "fuzzy" }
 vim.opt.shortmess:append("c")
 
-vim.lsp.config("angularls", {
-	filetypes = { "htmlangular", "html" },
-	root_markers = { "angular.json" },
-})
-
 vim.lsp.config["dartls"] = {
 	cmd = {
 		"fvm",
@@ -26,6 +21,7 @@ vim.lsp.config("emmet_ls", { filetypes = { "htmlangular", "html", "blade", "scss
 -- vim.lsp.config("ts_ls", { filetypes = { "typescript" } })
 vim.lsp.config("angularls", {
 	filetypes = { "html", "htmlangular" },
+	root_markers = { "angular.json" },
 	cmd = function(dispatchers, config)
 		local root_dir = (config and config.root_dir) or vim.fn.getcwd()
 		-- Always resolve @angular/language-service from Mason's own bundle, matched
