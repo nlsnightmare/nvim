@@ -12,8 +12,6 @@ end
 local tab_size = 4
 
 vim.opt.guicursor = ""
-
-vim.opt.guicursor = ""
 vim.opt.ignorecase = true
 
 -- no idea why this doesn't work
